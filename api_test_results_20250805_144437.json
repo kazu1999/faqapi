@@ -1,0 +1,115 @@
+{
+  "test_summary": {
+    "total": 15,
+    "passed": 15,
+    "failed": 0,
+    "timestamp": "2025-08-05T14:44:37.279588"
+  },
+  "results": [
+    {
+      "test_name": "接続テスト",
+      "success": true,
+      "message": "APIサーバーに接続できました",
+      "data": null,
+      "timestamp": "2025-08-05T14:43:26.551863"
+    },
+    {
+      "test_name": "ヘルスチェック",
+      "success": true,
+      "message": "状態: healthy",
+      "data": null,
+      "timestamp": "2025-08-05T14:43:26.552603"
+    },
+    {
+      "test_name": "ルートエンドポイント",
+      "success": true,
+      "message": "API: FAQ回答API",
+      "data": null,
+      "timestamp": "2025-08-05T14:43:27.063080"
+    },
+    {
+      "test_name": "FAQ一覧取得",
+      "success": true,
+      "message": "45件のFAQを取得",
+      "data": null,
+      "timestamp": "2025-08-05T14:43:28.441386"
+    },
+    {
+      "test_name": "FAQ検索",
+      "success": true,
+      "message": "'工事'で23件の結果",
+      "data": null,
+      "timestamp": "2025-08-05T14:43:29.584602"
+    },
+    {
+      "test_name": "設定情報取得",
+      "success": true,
+      "message": "設定情報を取得",
+      "data": null,
+      "timestamp": "2025-08-05T14:43:30.094249"
+    },
+    {
+      "test_name": "設定再読み込み",
+      "success": true,
+      "message": "設定を再読み込みしました",
+      "data": null,
+      "timestamp": "2025-08-05T14:43:30.101557"
+    },
+    {
+      "test_name": "情報取得",
+      "success": true,
+      "message": "API: FAQ回答API v1.0.0",
+      "data": null,
+      "timestamp": "2025-08-05T14:43:30.612019"
+    },
+    {
+      "test_name": "エラーハンドリング: 空の質問",
+      "success": true,
+      "message": "適切にエラーを検出",
+      "data": null,
+      "timestamp": "2025-08-05T14:43:31.122420"
+    },
+    {
+      "test_name": "エラーハンドリング: 空の検索キーワード",
+      "success": true,
+      "message": "適切にエラーを検出",
+      "data": null,
+      "timestamp": "2025-08-05T14:43:31.124436"
+    },
+    {
+      "test_name": "質問回答: インターホンの工事について教えてください...",
+      "success": true,
+      "message": "回答: 質問: インターホンの工事について教えてください\n回答: 今回の工事は、お住まいのインターホン設備の交換と、その周辺機器の動作確認を行うものです。作業時間は工事資料をご覧ください。また工事にはご在宅・...",
+      "data": null,
+      "timestamp": "2025-08-05T14:43:34.500618"
+    },
+    {
+      "test_name": "質問回答: 工事の日程変更はできますか？...",
+      "success": true,
+      "message": "回答: 工事の日程変更は可能です。工事資料に記載のフリーダイヤルまでご連絡いただければ、日程変更の手続きをお手伝いいたします。",
+      "data": null,
+      "timestamp": "2025-08-05T14:43:37.382015"
+    },
+    {
+      "test_name": "質問回答: 立会いは必要ですか？...",
+      "success": true,
+      "message": "回答: 基本的には立ち会いが必要ですので、必ずご在宅をお願いいたします。",
+      "data": null,
+      "timestamp": "2025-08-05T14:43:40.137641"
+    },
+    {
+      "test_name": "質問回答: 工事時間はどのくらいですか？...",
+      "success": true,
+      "message": "回答: 質問: どのような工事ですか？\n回答: 今回の工事は、お住まいのインターホン設備の交換と、その周辺機器の動作確認を行うものです。\n作業時間は工事資料をご覧ください。また工事にはご在宅・お立会いをお願い...",
+      "data": null,
+      "timestamp": "2025-08-05T14:43:43.368388"
+    },
+    {
+      "test_name": "質問回答: 騒音はどのくらいの音がするのか？...",
+      "success": true,
+      "message": "回答: 標準工事では、ネジを締める際の電動ドライバーの音のみとなります。なお、警報機や感知器の動作確認時には警報音が鳴ることがございます。また、ワイヤレス増設親機の設置時に壁に穴を開ける可能性があり、その際は...",
+      "data": null,
+      "timestamp": "2025-08-05T14:43:47.034848"
+    }
+  ]
+}

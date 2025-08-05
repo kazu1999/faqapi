@@ -1,0 +1,41 @@
+# FAQ回答API設定ファイル
+
+# OpenAI設定
+openai:
+  default_model: "gpt-4o-mini"
+  max_tokens: 500
+  temperature: 0.3
+
+# FAQ設定
+faq:
+  default_url: "https://www2.489501.jp/testueda/faq_nanatest.php"
+  timeout: 20
+
+# API設定
+api:
+  host: "0.0.0.0"
+  port: 8000
+  title: "FAQ回答API"
+  description: "ユーザーの質問を受け取り、FAQデータベースから適切な回答を返すAPI"
+  version: "1.0.0"
+
+# システムプロンプト設定
+system_prompt:
+  role: "あなたは物件の修繕の日程調整を行う会社の自動電話応答です。提供されたFAQデータベースを元にして、ユーザーからの質問に答えてください。電話の応答なので余分な出力はしないでください。"
+  
+  rules:
+    - "回答は簡潔で分かりやすく、日本語で提供してください"
+  
+  template: |
+    {role}
+
+    回答する際は以下のルールに従ってください：
+    {rules}
+
+    FAQデータベース：
+    {faq_data}
+
+# ログ設定
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s" 
